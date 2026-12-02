@@ -5,12 +5,13 @@ Primary site: https://jaxsystems.ai/
 Primary contact route: https://jaxsystems.ai/contact
 
 Current public offer:
-- Start with one free working session: one question, one of seven business areas, up to 60 minutes, owner or decision-maker present, one session per business.
-- Direct build: $2,499 for one agreed improvement after a signed scope card covering the trigger, end state, tools, rules, exclusions, tests, owner, and price.
-- Business Improvement Plan: $999 Business Improvement Plan covering all seven areas at a high level, with ranked opportunities, measurement, and one implementation blueprint. The $999 credit applies in full to the first build, leaving $1,500.
-- Optional support: $499/month for the agreed improvement after launch.
-- Eligible extra improvement: $1,500 when it reuses the approved setup and access. Eligible live extra support: $250/month.
-- The seven areas are Offer, Marketing, Sales, Delivery and customer experience, Retention, Operations and people, and Finance.
+- Start with one free working session: one question, one of seven systems, up to 60 minutes, owner or decision-maker present, one session per business.
+- Seven small-business systems, installed one at a time. Every system starts at $3,000 for a standard setup.
+- Five factors move the price: Connections, Volume per month, Risk & compliance, Decision-makers, Users & seats. Each "Expanded" factor adds $500; each "Complex" factor adds $1,000. A single system ranges $3,000 to $8,000.
+- Data cleanup is billed separately at $200/hour after one look.
+- Business Improvement Plan: $1,000, reviews all seven systems at a high level, with ranked opportunities, measurement, and one implementation blueprint. The $1,000 credits in full once toward the first build.
+- Optional care: $500/month for the first live system, plus $250/month per additional system.
+- The seven systems are Leads In, New Work Started, Work Delivered, Money Collected, Customers Kept, Team Coordinated, and Everything Visible.
 
 Pages:
 - https://jaxsystems.ai/

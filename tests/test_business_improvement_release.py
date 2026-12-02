@@ -9,7 +9,7 @@ class BusinessImprovementReleaseTest(unittest.TestCase):
     def test_approved_homepage(self):
         html = (PUBLIC / 'index.html').read_text()
         self.assertTrue('Practical AI and better systems for Jacksonville small businesses' in html)
-        self.assertTrue('Request a free working session' in html and 'See the two paid paths' in html)
+        self.assertTrue('Request a free working session' in html and 'See the seven systems' in html)
         self.assertTrue('Business judgment.' in html and 'Hands-on engineering.' in html)
         self.assertTrue('systems that work in the background' in html and 'not learning another tool' in html)
         self.assertTrue('class="experience-illustration"' in html)
@@ -22,20 +22,20 @@ class BusinessImprovementReleaseTest(unittest.TestCase):
         html = (PUBLIC / 'pricing.html').read_text()
         for part in (
             'free working session',
-            'one specific question',
+            'One question, one system',
             'Business Improvement Plan',
-            'Build one improvement · $2,499',
-            'Business Improvement Plan · $999',
-            '$1,500',
-            '$499/month optional support',
-            '$250/month',
+            'Build one system · from $3,000',
+            'Business Improvement Plan · $1,000',
+            '$3,000',
+            '$500/month care',
+            '+$250/month',
             'Priorities',
             'measurement',
             'One implementation blueprint',
             'You keep the plan either way',
         ):
             self.assertTrue(part in html, part)
-        self.assertTrue('targets are not guaranteed results' in html and 'A high-level review of all seven business areas' in html)
+        self.assertTrue('targets are not guaranteed results' in html and 'A high-level review of all seven systems' in html)
 
     def test_real_contact_form(self):
         html = (PUBLIC / 'contact.html').read_text()

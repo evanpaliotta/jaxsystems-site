@@ -17,13 +17,13 @@ class StoryOfferRefreshTest(unittest.TestCase):
 
     def test_pricing_uses_consumer_friendly_paths_and_keeps_written_terms(self):
         pricing = (PUBLIC / 'pricing.html').read_text()
-        self.assertIn('Know what needs fixing?', pricing)
-        self.assertIn('Not sure where to start?', pricing)
-        self.assertIn('Build one improvement · $2,499', pricing)
-        self.assertIn('Business Improvement Plan · $999', pricing)
+        self.assertIn('Ready to build?', pricing)
+        self.assertIn('Want the wider view first?', pricing)
+        self.assertIn('Build one system · from $3,000', pricing)
+        self.assertIn('Business Improvement Plan · $1,000', pricing)
         for label in ('2A.', '2B.', 'Path A', 'Path B'):
             self.assertNotIn(label, pricing)
-        for amount in ('$2,499', '$999', '$1,500', '$499/month', '$250/month'):
+        for amount in ('$3,000', '$1,000', '+$500', '+$1,000', '$500/month', '+$250/month'):
             self.assertIn(amount, pricing)
         self.assertIn('must be agreed in writing before payment', pricing)
         self.assertNotIn('Important limits and unresolved terms.', pricing)

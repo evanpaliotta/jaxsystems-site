@@ -47,11 +47,11 @@ class OfferContractTest(unittest.TestCase):
     def test_pricing_page_explains_the_two_paid_paths_and_credit(self):
         pricing = (PUBLIC / 'pricing.html').read_text()
         for marker in (
-            'Build one improvement · $2,499',
-            'Business Improvement Plan · $999',
-            '$1,500',
-            '$499/month optional support',
-            '$250/month',
+            'Build one system · from $3,000',
+            'Business Improvement Plan · $1,000',
+            '$3,000',
+            '$500/month care',
+            '+$250/month',
             'signed scope card',
             'One implementation blueprint',
             'credited in full',
@@ -63,7 +63,7 @@ class OfferContractTest(unittest.TestCase):
         pricing = (PUBLIC / 'pricing.html').read_text()
         self.assertNotIn('id="seven-areas-heading"', pricing)
         self.assertNotIn('The seven business areas stay the same.', pricing)
-        for marker in ('$999', '$2,499', '$499/month', '$1,500', '$250/month'):
+        for marker in ('$3,000', '$1,000', '$500/month', '+$250/month', '$200/hour'):
             self.assertIn(marker, pricing)
 
     def test_seven_business_areas_remain_in_the_help_catalogues(self):
@@ -76,7 +76,7 @@ class OfferContractTest(unittest.TestCase):
 
     def test_pricing_metadata_and_repeat_scope_match_the_approved_offer(self):
         pricing = (PUBLIC / 'pricing.html').read_text()
-        self.assertIn('content="Jacksonville pricing for a free working session, direct builds and Business Improvement Plans with optional support and clearly scoped follow-on work.', pricing)
+        self.assertIn('content="Jacksonville pricing: a free working session, a $1,000 Business Improvement Plan, and seven systems each starting at $3,000 with five clear factors that move the price.', pricing)
         self.assertNotIn('pricing for discovery', pricing)
         self.assertIn('approved setup and access', pricing)
         self.assertNotIn('setup and approach', pricing)
