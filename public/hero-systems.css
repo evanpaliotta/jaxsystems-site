@@ -1,81 +1,61 @@
-/* Split hero: calm typographic copy on the left, an interactive seven-systems
-   demo on the right. Replaces the video film-frame and animated headline. */
+/* Split hero: calm typographic copy on the left, a compact visual
+   seven-systems demo on the right. Replaces the video film-frame. */
 
 .hero-systems {
   display: grid;
-  grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr);
-  gap: clamp(28px, 4vw, 56px);
+  grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.06fr);
+  gap: clamp(28px, 4vw, 60px);
   align-items: center;
-  padding: 44px 0 20px;
+  padding: 44px 0 24px;
 }
 
 .hero-systems-copy { display: grid; gap: 20px; }
 
-.hero-systems-copy .hero-kicker {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  margin: 0;
-  text-transform: uppercase;
-  letter-spacing: 0.12em;
-  font-size: 0.75rem;
-  font-weight: 800;
-  color: var(--teal);
-}
-
-.hero-systems-copy .hero-kicker::before {
-  content: '';
-  width: 10px;
-  height: 10px;
-  border-radius: 999px;
-  background: var(--gold);
-  box-shadow: 0 0 0 6px rgba(212, 159, 45, 0.14);
-}
-
+/* Sizing the headline to the column width (not the viewport) keeps the
+   longest phrase "Help more customers." from bleeding into the demo. */
 .hero-systems-copy h1 {
   margin: 0;
-  font-size: clamp(2.7rem, 5.4vw, 4.6rem);
-  line-height: 1.02;
-  letter-spacing: -0.055em;
+  font-size: clamp(1.9rem, 4.2vw, 3.1rem);
+  line-height: 1.05;
+  letter-spacing: -0.05em;
 }
 
-.hero-systems-copy h1 span { display: block; white-space: nowrap; }
+.hero-systems-copy h1 span { display: block; }
 
 .hero-systems-copy .lede {
-  font-size: 1.12rem;
-  max-width: 34rem;
+  font-size: 1.08rem;
+  max-width: 30rem;
+  color: var(--ink-soft);
 }
 
-.hero-systems-copy .hero-actions { margin-top: 6px; }
+.hero-systems-copy .hero-actions { margin-top: 8px; }
 
-/* --- Interactive command center --- */
+/* --- Visual command center --- */
 .systems-demo {
-  position: relative;
   display: grid;
-  gap: 16px;
-  padding: 22px;
-  border-radius: 30px;
+  gap: 14px;
+  padding: 20px;
+  border-radius: 26px;
   border: 1px solid rgba(17, 35, 44, 0.08);
   background:
-    radial-gradient(circle at top right, rgba(212, 159, 45, 0.14), transparent 34%),
-    linear-gradient(180deg, rgba(255, 255, 255, 0.9), rgba(223, 240, 237, 0.6));
+    linear-gradient(180deg, rgba(255, 255, 255, 0.9), rgba(223, 240, 237, 0.55));
   box-shadow: var(--shadow);
 }
 
 .systems-tabs {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 7px;
 }
 
 .systems-tab {
-  min-height: 40px;
-  padding: 8px 14px;
+  min-height: 38px;
+  padding: 7px 13px;
   border: 1px solid rgba(13, 95, 105, 0.16);
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.82);
   color: var(--ink-soft);
-  font-size: 0.86rem;
+  font-size: 0.82rem;
   font-weight: 650;
   white-space: nowrap;
 }
@@ -91,10 +71,10 @@
 
 .systems-panel {
   display: grid;
-  gap: 12px;
-  padding: 18px;
-  border-radius: 20px;
-  background: rgba(255, 255, 255, 0.72);
+  gap: 10px;
+  padding: 16px;
+  border-radius: 18px;
+  background: var(--accent, rgba(255, 255, 255, 0.72));
   border: 1px solid rgba(17, 35, 44, 0.06);
 }
 
@@ -102,7 +82,7 @@
 
 .systems-num {
   margin: 0;
-  font-size: 0.72rem;
+  font-size: 0.68rem;
   font-weight: 800;
   letter-spacing: 0.11em;
   text-transform: uppercase;
@@ -111,71 +91,37 @@
 
 .systems-panel h3 {
   margin: 0;
-  font-size: 1.4rem;
+  font-size: 1.22rem;
   letter-spacing: -0.03em;
   line-height: 1.1;
 }
 
-.systems-strain {
+.systems-visual {
+  border: 1px solid rgba(17, 35, 44, 0.08);
+  border-radius: 12px;
+  background: #fbfaf4;
+  overflow: hidden;
+}
+
+.sys-diagram { display: block; width: 100%; height: auto; }
+
+.systems-caption {
   margin: 0;
   color: var(--ink-soft);
-  font-size: 0.95rem;
-}
-
-.systems-phases {
-  list-style: none;
-  margin: 4px 0 0;
-  padding: 0;
-  display: grid;
-  gap: 8px;
-}
-
-.systems-phases li {
-  display: grid;
-  grid-template-columns: 30px minmax(0, 1fr);
-  gap: 10px;
-  align-items: start;
-  padding: 10px 12px;
-  border-radius: 14px;
-  background: rgba(244, 247, 245, 0.9);
-  border: 1px solid rgba(17, 35, 44, 0.05);
-}
-
-.systems-phases li > span {
-  display: inline-flex;
-  width: 26px;
-  height: 26px;
-  align-items: center;
-  justify-content: center;
-  border-radius: 9px;
-  background: rgba(13, 95, 105, 0.12);
-  color: var(--teal);
-  font-size: 0.72rem;
-  font-weight: 800;
-}
-
-.systems-phases strong {
-  display: block;
-  font-size: 0.9rem;
-  letter-spacing: -0.01em;
-}
-
-.systems-phases p {
-  margin: 1px 0 0;
-  color: var(--ink-soft);
-  font-size: 0.84rem;
+  font-size: 0.86rem;
   line-height: 1.45;
 }
 
 @media (max-width: 1024px) {
-  .hero-systems { grid-template-columns: 1fr; gap: 28px; }
-  .hero-systems-copy .lede { max-width: 40rem; }
+  .hero-systems { grid-template-columns: 1fr; gap: 26px; }
+  .hero-systems-copy { justify-items: start; }
+  .hero-systems-copy .lede { max-width: 44rem; }
 }
 
 @media (max-width: 760px) {
   .hero-systems { padding-top: 28px; }
-  .hero-systems-copy h1 { font-size: clamp(2.1rem, 8.5vw, 3.1rem); line-height: 1.06; letter-spacing: -0.035em; }
-  .systems-demo { padding: 18px; border-radius: 24px; }
+  .hero-systems-copy h1 { font-size: clamp(2rem, 8.6vw, 2.9rem); line-height: 1.06; letter-spacing: -0.04em; }
+  .systems-demo { padding: 16px; border-radius: 22px; }
   .systems-tabs { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; scrollbar-width: thin; }
-  .systems-panel { padding: 15px; }
+  .systems-panel { padding: 12px; }
 }
