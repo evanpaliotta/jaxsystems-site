@@ -3,7 +3,7 @@
 
 .hero-systems {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
   gap: clamp(28px, 4vw, 60px);
   align-items: center;
   padding: 44px 0 24px;
@@ -15,7 +15,7 @@
    longest phrase "Help more customers." from bleeding into the demo. */
 .hero-systems-copy h1 {
   margin: 0;
-  font-size: clamp(2.05rem, 9cqw, 3.5rem);
+  font-size: clamp(2.05rem, 9.4cqw, 3.6rem);
   line-height: 1.04;
   letter-spacing: -0.05em;
 }
