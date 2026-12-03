@@ -63,6 +63,7 @@
   cursor: grab;
   user-select: none;
   padding-bottom: 4px;
+  position: relative;
 }
 
 .systems-tabs::-webkit-scrollbar { display: none; }

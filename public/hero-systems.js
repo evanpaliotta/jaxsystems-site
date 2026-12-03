@@ -21,9 +21,11 @@
   let index = 0;
 
   const reveal = (tab) => {
+    // Scroll only the rail (never the page) so auto-play doesn't yank the
+    // visitor back up to the hero while they're reading further down.
     if (!rail || !tab) return;
-    const behavior = reducedMotion.matches ? 'auto' : 'smooth';
-    tab.scrollIntoView({ behavior, block: 'nearest', inline: 'center' });
+    const target = tab.offsetLeft - (rail.clientWidth - tab.offsetWidth) / 2;
+    rail.scrollTo({ left: target, behavior: reducedMotion.matches ? 'auto' : 'smooth' });
   };
 
   const activate = (id, focusButton = false) => {
