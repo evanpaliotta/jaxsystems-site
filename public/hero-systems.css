@@ -33,6 +33,7 @@
 /* --- Visual command center --- */
 .systems-demo {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 14px;
   padding: 20px;
   border-radius: 26px;
@@ -46,6 +47,7 @@
   display: flex;
   align-items: center;
   gap: 8px;
+  min-width: 0;
 }
 
 .systems-tabs {
