@@ -3,28 +3,28 @@
 
 .hero-systems {
   display: grid;
-  grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.06fr);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: clamp(28px, 4vw, 60px);
   align-items: center;
   padding: 44px 0 24px;
 }
 
-.hero-systems-copy { display: grid; gap: 20px; }
+.hero-systems-copy { display: grid; gap: 20px; container-type: inline-size; }
 
 /* Sizing the headline to the column width (not the viewport) keeps the
    longest phrase "Help more customers." from bleeding into the demo. */
 .hero-systems-copy h1 {
   margin: 0;
-  font-size: clamp(1.9rem, 4.2vw, 3.1rem);
-  line-height: 1.05;
+  font-size: clamp(2.05rem, 9cqw, 3.5rem);
+  line-height: 1.04;
   letter-spacing: -0.05em;
 }
 
 .hero-systems-copy h1 span { display: block; }
 
 .hero-systems-copy .lede {
-  font-size: 1.08rem;
-  max-width: 30rem;
+  font-size: 1.13rem;
+  max-width: 32rem;
   color: var(--ink-soft);
 }
 
@@ -129,7 +129,13 @@
   white-space: nowrap;
 }
 
-.sys-body { display: grid; gap: 9px; padding: 13px 14px 15px; }
+.sys-body {
+  display: grid;
+  gap: 9px;
+  padding: 13px 14px 15px;
+  min-height: 132px;
+  align-content: center;
+}
 
 .sys-row { display: flex; align-items: center; gap: 10px; }
 
