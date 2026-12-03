@@ -13,9 +13,9 @@
       <meta name="robots" content="index,follow,max-image-preview:large">
       <link rel="canonical" href="https://jaxsystems.ai/">
       <link rel="stylesheet" href="site.css?v=1221cec09b5b">
-            <link rel="stylesheet" href="hero-systems.css?v=6d208c1e3467">
+            <link rel="stylesheet" href="hero-systems.css?v=f1898b84fb91">
             <script src="site.js?v=ab345a7f6ab2" defer></script>
-            <script src="hero-systems.js?v=f2c6947d76cd" defer></script>
+            <script src="hero-systems.js?v=c706acb2c4e9" defer></script>
       <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "Organization",
@@ -94,15 +94,21 @@
   </div>
 
   <div class="systems-demo" aria-label="Interactive demo of the seven systems">
+    <div class="systems-navrow">
     <div class="systems-tabs" role="tablist" aria-label="Choose a system">
-      <button class="systems-tab" type="button" role="tab" id="sys-tab-leads-in" aria-controls="sys-panel-leads-in" aria-selected="true" data-system="leads-in">Leads In</button>
-      <button class="systems-tab" type="button" role="tab" id="sys-tab-work-started" aria-controls="sys-panel-work-started" aria-selected="false" tabindex="-1" data-system="work-started">New Work Started</button>
-      <button class="systems-tab" type="button" role="tab" id="sys-tab-work-delivered" aria-controls="sys-panel-work-delivered" aria-selected="false" tabindex="-1" data-system="work-delivered">Work Delivered</button>
-      <button class="systems-tab" type="button" role="tab" id="sys-tab-money-collected" aria-controls="sys-panel-money-collected" aria-selected="false" tabindex="-1" data-system="money-collected">Money Collected</button>
-      <button class="systems-tab" type="button" role="tab" id="sys-tab-customers-kept" aria-controls="sys-panel-customers-kept" aria-selected="false" tabindex="-1" data-system="customers-kept">Customers Kept</button>
-      <button class="systems-tab" type="button" role="tab" id="sys-tab-team-coordinated" aria-controls="sys-panel-team-coordinated" aria-selected="false" tabindex="-1" data-system="team-coordinated">Team Coordinated</button>
-      <button class="systems-tab" type="button" role="tab" id="sys-tab-everything-visible" aria-controls="sys-panel-everything-visible" aria-selected="false" tabindex="-1" data-system="everything-visible">Everything Visible</button>
+      <button class="systems-tab" type="button" role="tab" id="sys-tab-leads-in" aria-controls="sys-panel-leads-in" aria-selected="true" data-system="leads-in" style="--tab-accent:#e4eee7">Leads In</button>
+      <button class="systems-tab" type="button" role="tab" id="sys-tab-work-started" aria-controls="sys-panel-work-started" aria-selected="false" tabindex="-1" data-system="work-started" style="--tab-accent:#f2ead7">New Work Started</button>
+      <button class="systems-tab" type="button" role="tab" id="sys-tab-work-delivered" aria-controls="sys-panel-work-delivered" aria-selected="false" tabindex="-1" data-system="work-delivered" style="--tab-accent:#e6ecef">Work Delivered</button>
+      <button class="systems-tab" type="button" role="tab" id="sys-tab-money-collected" aria-controls="sys-panel-money-collected" aria-selected="false" tabindex="-1" data-system="money-collected" style="--tab-accent:#e6eee6">Money Collected</button>
+      <button class="systems-tab" type="button" role="tab" id="sys-tab-customers-kept" aria-controls="sys-panel-customers-kept" aria-selected="false" tabindex="-1" data-system="customers-kept" style="--tab-accent:#f3ead9">Customers Kept</button>
+      <button class="systems-tab" type="button" role="tab" id="sys-tab-team-coordinated" aria-controls="sys-panel-team-coordinated" aria-selected="false" tabindex="-1" data-system="team-coordinated" style="--tab-accent:#e7edf3">Team Coordinated</button>
+      <button class="systems-tab" type="button" role="tab" id="sys-tab-everything-visible" aria-controls="sys-panel-everything-visible" aria-selected="false" tabindex="-1" data-system="everything-visible" style="--tab-accent:#dfeee8">Everything Visible</button>
     </div>
+    <div class="systems-arrows">
+      <button type="button" class="systems-arrow" id="systems-prev" aria-label="Previous system">&#8592;</button>
+      <button type="button" class="systems-arrow" id="systems-next" aria-label="Next system">&#8594;</button>
+    </div>
+  </div>
     <div class="systems-panels">
       <article class="systems-panel" role="tabpanel" id="sys-panel-leads-in" aria-labelledby="sys-tab-leads-in" data-system-panel="leads-in" style="--accent:#e4eee7">
         <p class="systems-num">01 · Leads In</p>
