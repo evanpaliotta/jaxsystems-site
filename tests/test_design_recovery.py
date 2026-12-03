@@ -44,13 +44,14 @@ class DesignRecoveryTest(unittest.TestCase):
                 self.assertEqual(html.count('src="jax-local-makers.webp"'), 2, page.name)
             self.assertNotIn('<svg viewBox="0 0 48 36"', html, page.name)
 
-    def test_homepage_headline_is_the_seven_systems_positioning(self):
+    def test_homepage_headline_has_three_separate_phrases(self):
         html = (PUBLIC / 'index.html').read_text()
         heading = re.search(r'<h1\b[^>]*>(.*?)</h1>', html, re.S)
         self.assertIsNotNone(heading)
         if heading is None:
             return
-        self.assertEqual(heading.group(1).strip(), 'Seven systems. One calmer business.')
+        phrases = re.findall(r'<span[^>]*>(.*?)</span>', heading.group(1))
+        self.assertEqual(phrases, ['Win more work.', 'Help more customers.', 'Get more time back.'])
 
     def test_remove_requested_homepage_footer_copy(self):
         home = (PUBLIC / 'index.html').read_text()
@@ -96,7 +97,7 @@ class DesignRecoveryTest(unittest.TestCase):
 
     def test_home_has_split_interactive_hero(self):
         html = (PUBLIC / 'index.html').read_text()
-        self.assertIn('Seven systems. One calmer business.', html)
+        self.assertIn('Win more work. Help more customers. Get more time back.', html)
         self.assertIn('Jacksonville-based AI help for small businesses.', html)
         self.assertIn('class="hero-systems"', html)
         self.assertIn('class="systems-demo"', html)

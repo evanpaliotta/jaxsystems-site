@@ -1,7 +1,8 @@
 'use strict';
 
-/* Interactive seven-systems demo: tab switching with keyboard support and an
-   optional gentle play-through. Respects prefers-reduced-motion. */
+/* Auto-playing seven-systems demo: cycles through the seven systems on a gentle
+   timer. Clicking or focusing a tab pauses the cycle so a visitor can read at
+   their own pace. Respects prefers-reduced-motion. */
 
 (function () {
   const demo = document.querySelector('.systems-demo');
@@ -9,7 +10,6 @@
 
   const tabs = Array.from(demo.querySelectorAll('[data-system]'));
   const panels = Array.from(demo.querySelectorAll('[data-system-panel]'));
-  const play = document.getElementById('systems-play');
   if (!tabs.length || !panels.length) return;
 
   let timer = null;
@@ -30,12 +30,10 @@
 
   const stop = () => {
     if (timer) { clearInterval(timer); timer = null; }
-    if (play) play.setAttribute('aria-pressed', 'false');
   };
 
   const start = () => {
     if (timer) return;
-    if (play) play.setAttribute('aria-pressed', 'true');
     timer = setInterval(() => {
       const next = (index + 1) % tabs.length;
       activate(tabs[next].dataset.system);
@@ -58,13 +56,9 @@
     });
   });
 
-  if (play) {
-    play.addEventListener('click', () => (timer ? stop() : start()));
-  }
-
-  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-  if (reducedMotion.matches && play) play.hidden = true;
-
   const first = tabs.find((tab) => tab.getAttribute('aria-selected') === 'true') || tabs[0];
   activate(first.dataset.system);
+
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  if (!reducedMotion.matches) start();
 })();

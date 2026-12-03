@@ -17,7 +17,7 @@ CONTENT_PAGES = {
 REDIRECT_PAGES = {'how-it-works.html'}
 ALL_PAGES = CONTENT_PAGES | REDIRECT_PAGES
 CANONICAL_BASE = 'https://jaxsystems.ai/'
-TAGLINE = 'Seven systems. One calmer business.'
+TAGLINE = 'Win more work. Help more customers. Get more time back.'
 LOCAL_DESCRIPTOR = 'Jacksonville-based AI help for small businesses.'
 
 
