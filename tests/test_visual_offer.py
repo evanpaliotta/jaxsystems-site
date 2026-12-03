@@ -11,7 +11,7 @@ class VisualOfferTest(unittest.TestCase):
         self.assertIn('id="free-session-invitation"', html)
         self.assertIn('class="session-invitation"', html)
         self.assertIn('class="session-worksheet-visual"', html)
-        self.assertIn('One system', html)
+        self.assertIn('One area', html)
         self.assertIn('One question', html)
         self.assertIn('Up to 60 minutes', html)
         self.assertIn('Written summary', html)
@@ -32,7 +32,7 @@ class VisualOfferTest(unittest.TestCase):
     def test_contact_page_leads_with_the_free_session_terms(self):
         html = (PUBLIC / 'contact.html').read_text()
         self.assertIn('id="session-lead"', html)
-        self.assertIn('1 system', html)
+        self.assertIn('1 area', html)
         self.assertIn('1 question', html)
         self.assertIn('up to 60 minutes', html)
         self.assertIn('written summary', html)

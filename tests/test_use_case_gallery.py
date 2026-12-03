@@ -18,10 +18,10 @@ class GalleryDocument(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
-        if tag == 'button' and attrs.get('role') == 'tab' and attrs.get('id', '').startswith('tab-'):
+        if tag == 'button' and attrs.get('role') == 'tab':
             self._tab = {'attrs': attrs, 'text': []}
             self.tabs.append(self._tab)
-        if tag == 'article' and attrs.get('role') == 'tabpanel' and attrs.get('id', '').startswith('case-'):
+        if tag == 'article' and attrs.get('role') == 'tabpanel':
             self.panels.append(attrs)
         if tag == 'button' and attrs.get('id') in {'cycle-toggle', 'prev', 'next'}:
             self.controls.append(attrs)
