@@ -90,8 +90,7 @@ class PublicSiteTest(unittest.TestCase):
         self.assertIn(LOCAL_DESCRIPTOR, home)
         self.assertIn('Request a free working session', home)
         self.assertIn('Pick a familiar slowdown.<br>See a clearer way through.', home)
-        self.assertIn('class="film-frame"', home)
-        self.assertIn('hero.mp4', home)
+        self.assertIn('class="systems-demo"', home)
         self.assertNotIn('data-demo-stage', home)
         self.assertNotIn('design study', home.lower())
         self.assertNotIn('prototype', home.lower())
@@ -227,7 +226,7 @@ class PublicSiteTest(unittest.TestCase):
 
     def test_broad_page_replaces_the_old_ways_redirect(self):
         html = (PUBLIC / 'ways-we-help.html').read_text()
-        self.assertIn('How we help across seven business areas', html)
+        self.assertIn('How we help across seven business systems', html)
         self.assertIn('href="how-we-help.html"', html)
         self.assertNotIn('location.replace', html)
 

@@ -13,9 +13,9 @@
       <meta name="robots" content="index,follow,max-image-preview:large">
       <link rel="canonical" href="https://jaxsystems.ai/">
       <link rel="stylesheet" href="site.css?v=1221cec09b5b">
-      <link rel="stylesheet" href="workshop.css?v=9fbd590884d9">
-      <script src="site.js?v=ab345a7f6ab2" defer></script>
-      <script src="workshop.js?v=67b5b86dd56a" defer></script>
+            <link rel="stylesheet" href="hero-systems.css?v=457772e77224">
+            <script src="site.js?v=ab345a7f6ab2" defer></script>
+            <script src="hero-systems.js?v=0faf489610db" defer></script>
       <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "Organization",
@@ -57,7 +57,7 @@
 
           <link rel="stylesheet" href="how-we-help.css?v=c72fd2441fc3">
       <link rel="stylesheet" href="workflow-visual-6428c1f98a21.css?v=6428c1f98a21">
-      <script src="how-we-help.js?v=1af843650661" defer></script>
+      <script src="how-we-help.js?v=e534b3e884da" defer></script>
       <script src="workflow-visual-7ba2a9654c72.js?v=7ba2a9654c72" defer></script>
 <link rel="stylesheet" href="refinements.css?v=400b3b02f6d1">
 <link rel="stylesheet" href="offer-experience.css?v=77708c6c1566">
@@ -76,30 +76,84 @@
           <nav class="site-nav" id="site-nav" aria-label="Main navigation">
             <a href="index.html" aria-current="page">Home</a>
 <a href="ways-we-help.html">How we help</a>
-<a href="how-we-help.html">Industries</a>
+<a href="how-we-help.html" data-help-link>Industries</a>
 <a href="pricing.html">Pricing</a>
 <a class="pill" href="contact.html#contact-form">Get in touch</a>
           </nav>
         </header>
         <main id="main">
 
-<section class="workshop-hero">
-  <div class="workshop-intro">
-    <div class="hero-copy">
-
-      <h1 aria-label="Win more work. Help more customers. Get more time back."><span>Win more work.</span> <span>Help more customers.</span> <span>Get more time back.</span></h1>
-      <p class="hero-subheading hero-subheading--tight">Practical AI and better systems for Jacksonville small businesses—helping you follow up faster, keep work moving, and spend less time chasing details, even if you do not yet know what to fix.</p>
-      <div class="hero-actions">
-        <a class="pill" href="contact.html#contact-form">Request a free working session</a>
-        <a class="text-link" href="pricing.html#pricing-story">See the seven systems ↗</a>
-      </div>
+<section class="hero-systems" aria-labelledby="hero-heading">
+  <div class="hero-systems-copy">
+    <h1 id="hero-heading" aria-label="Win more work. Help more customers. Get more time back."><span>Win more work.</span> <span>Help more customers.</span> <span>Get more time back.</span></h1>
+    <p class="lede">Practical AI and better systems for Jacksonville small businesses—helping you follow up faster, keep work moving, and spend less time chasing details, even if you do not yet know what to fix.</p>
+    <div class="hero-actions">
+      <a class="pill" href="contact.html#contact-form">Request a free working session</a>
+      <a class="text-link" href="pricing.html#pricing-story">See the seven systems ↗</a>
     </div>
   </div>
-  <div class="film-frame">
-    <video muted loop playsinline preload="metadata" poster="poster.webp" aria-label="An illustration of an enquiry becoming an organized handoff for human review">
-      <source src="hero.mp4" type="video/mp4">
-    </video>
-      </div>
+
+  <div class="systems-demo" aria-label="Interactive demo of the seven systems">
+    <div class="systems-navrow">
+    <div class="systems-tabs" role="tablist" aria-label="Choose a system">
+      <button class="systems-tab" type="button" role="tab" id="sys-tab-leads-in" aria-controls="sys-panel-leads-in" aria-selected="true" data-system="leads-in" style="--tab-accent:#e4eee7">Leads In</button>
+      <button class="systems-tab" type="button" role="tab" id="sys-tab-work-started" aria-controls="sys-panel-work-started" aria-selected="false" tabindex="-1" data-system="work-started" style="--tab-accent:#f2ead7">New Work Started</button>
+      <button class="systems-tab" type="button" role="tab" id="sys-tab-work-delivered" aria-controls="sys-panel-work-delivered" aria-selected="false" tabindex="-1" data-system="work-delivered" style="--tab-accent:#e6ecef">Work Delivered</button>
+      <button class="systems-tab" type="button" role="tab" id="sys-tab-money-collected" aria-controls="sys-panel-money-collected" aria-selected="false" tabindex="-1" data-system="money-collected" style="--tab-accent:#e6eee6">Money Collected</button>
+      <button class="systems-tab" type="button" role="tab" id="sys-tab-customers-kept" aria-controls="sys-panel-customers-kept" aria-selected="false" tabindex="-1" data-system="customers-kept" style="--tab-accent:#f3ead9">Customers Kept</button>
+      <button class="systems-tab" type="button" role="tab" id="sys-tab-team-coordinated" aria-controls="sys-panel-team-coordinated" aria-selected="false" tabindex="-1" data-system="team-coordinated" style="--tab-accent:#e7edf3">Team Coordinated</button>
+      <button class="systems-tab" type="button" role="tab" id="sys-tab-everything-visible" aria-controls="sys-panel-everything-visible" aria-selected="false" tabindex="-1" data-system="everything-visible" style="--tab-accent:#dfeee8">Everything Visible</button>
+    </div>
+    <div class="systems-arrows">
+      <button type="button" class="systems-arrow" id="systems-prev" aria-label="Previous system">&#8592;</button>
+      <button type="button" class="systems-arrow" id="systems-next" aria-label="Next system">&#8594;</button>
+    </div>
+  </div>
+    <div class="systems-panels">
+      <article class="systems-panel" role="tabpanel" id="sys-panel-leads-in" aria-labelledby="sys-tab-leads-in" data-system-panel="leads-in" style="--accent:#e4eee7">
+        <p class="systems-num">01 · Leads In</p>
+        <h3>Lead Capture &amp; Pipeline</h3>
+        <div class="systems-visual"><div class="sys-head"><span class="sys-title">Lead intake</span><span class="sys-meta">3 open</span></div><div class="sys-body"><div class="sys-row"><span class="sys-dot" style="--dot:#d49f2d"></span><span class="sys-label">A/C replacement</span><span class="sys-pill" style="--pb:#f4e6bf;--pf:#87642f">New</span></div><div class="sys-row"><span class="sys-dot" style="--dot:#0d5f69"></span><span class="sys-label">Roof estimate</span><span class="sys-pill" style="--pb:#dcece2;--pf:#0d5f69">Follow-up</span></div><div class="sys-row"><span class="sys-dot" style="--dot:#2fa37c"></span><span class="sys-label">Plumbing call</span><span class="sys-pill" style="--pb:#dff0e4;--pf:#1c6b4a">Booked</span></div></div></div>
+        <p class="systems-caption">A missed call becomes a follow-up that never goes quiet.</p>
+      </article>
+      <article class="systems-panel" role="tabpanel" id="sys-panel-work-started" aria-labelledby="sys-tab-work-started" data-system-panel="work-started" style="--accent:#f2ead7">
+        <p class="systems-num">02 · New Work Started</p>
+        <h3>Onboarding &amp; Intake</h3>
+        <div class="systems-visual"><div class="sys-head"><span class="sys-title">Onboarding</span><span class="sys-meta">Ready to deliver</span></div><div class="sys-body"><div class="sys-row"><span class="sys-check"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 6.5l2.3 2.3 4.7-5" fill="none" stroke="#1c6b4a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="sys-label">Scope confirmed</span></div><div class="sys-row"><span class="sys-check"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 6.5l2.3 2.3 4.7-5" fill="none" stroke="#1c6b4a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="sys-label">Deposit received</span></div><div class="sys-row"><span class="sys-check"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 6.5l2.3 2.3 4.7-5" fill="none" stroke="#1c6b4a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="sys-label">Signed by owner</span></div></div></div>
+        <p class="systems-caption">From &#39;job won&#39; to scheduled — no details re-asked.</p>
+      </article>
+      <article class="systems-panel" role="tabpanel" id="sys-panel-work-delivered" aria-labelledby="sys-tab-work-delivered" data-system-panel="work-delivered" style="--accent:#e6ecef">
+        <p class="systems-num">03 · Work Delivered</p>
+        <h3>Delivery &amp; Production</h3>
+        <div class="systems-visual"><div class="sys-head"><span class="sys-title">Job board</span><span class="sys-meta">On track</span></div><div class="sys-body"><div class="sys-stages"><span class="sys-stage">To do</span><span class="sys-stage on">Doing</span><span class="sys-stage">Done</span></div><div class="sys-row"><span class="sys-avatar" style="--ab:#dcece2;--af:#0d5f69">Le</span><span class="sys-label">HVAC #87</span><span class="sys-pill" style="--pb:#dcece2;--pf:#0d5f69">Today</span></div></div></div>
+        <p class="systems-caption">Everyone sees who&#39;s on what, before the customer asks.</p>
+      </article>
+      <article class="systems-panel" role="tabpanel" id="sys-panel-money-collected" aria-labelledby="sys-tab-money-collected" data-system-panel="money-collected" style="--accent:#e6eee6">
+        <p class="systems-num">04 · Money Collected</p>
+        <h3>Finance &amp; Back Office</h3>
+        <div class="systems-visual"><div class="sys-head"><span class="sys-title">Invoicing</span><span class="sys-meta">Nothing overdue</span></div><div class="sys-body"><div class="sys-big"><span class="sys-amt">$1,320</span><span class="sys-paid">PAID</span></div><div class="sys-row"><span class="sys-dot" style="--dot:#2fa37c"></span><span class="sys-label">Collected on time</span></div></div></div>
+        <p class="systems-caption">From job done to paid, with the books in view.</p>
+      </article>
+      <article class="systems-panel" role="tabpanel" id="sys-panel-customers-kept" aria-labelledby="sys-tab-customers-kept" data-system-panel="customers-kept" style="--accent:#f3ead9">
+        <p class="systems-num">05 · Customers Kept</p>
+        <h3>Customer Experience &amp; Retention</h3>
+        <div class="systems-visual"><div class="sys-head"><span class="sys-title">Customers</span><span class="sys-meta">Next touches</span></div><div class="sys-body"><div class="sys-row"><span class="sys-avatar" style="--ab:#f4e6bf;--af:#87642f">RO</span><span class="sys-label">River Oaks Roofing</span><span class="sys-pill" style="--pb:#f4e6bf;--pf:#87642f">Check-in</span></div><div class="sys-row"><span class="sys-avatar" style="--ab:#dcece2;--af:#0d5f69">CH</span><span class="sys-label">Coastal HVAC</span><span class="sys-pill" style="--pb:#dcece2;--pf:#0d5f69">Review</span></div></div></div>
+        <p class="systems-caption">The next useful check-in lands on time, every time.</p>
+      </article>
+      <article class="systems-panel" role="tabpanel" id="sys-panel-team-coordinated" aria-labelledby="sys-tab-team-coordinated" data-system-panel="team-coordinated" style="--accent:#e7edf3">
+        <p class="systems-num">06 · Team Coordinated</p>
+        <h3>People &amp; Admin</h3>
+        <div class="systems-visual"><div class="sys-head"><span class="sys-title">Today's work</span><span class="sys-meta">Every task owned</span></div><div class="sys-body"><div class="sys-row"><span class="sys-avatar" style="--ab:#dcece2;--af:#0d5f69">Mi</span><span class="sys-label">Send estimate</span><span class="sys-pill" style="--pb:#dff0e4;--pf:#1c6b4a">Done</span></div><div class="sys-row"><span class="sys-avatar" style="--ab:#e6ecef;--af:#0d5f69">Le</span><span class="sys-label">Call HVAC lead</span><span class="sys-pill" style="--pb:#f2f4ee;--pf:#4d665e">Noon</span></div><div class="sys-row"><span class="sys-avatar" style="--ab:#f4e6bf;--af:#87642f">Jo</span><span class="sys-label">File permits</span><span class="sys-pill" style="--pb:#f2f4ee;--pf:#4d665e">3pm</span></div></div></div>
+        <p class="systems-caption">Every handoff has a name and a next step.</p>
+      </article>
+      <article class="systems-panel" role="tabpanel" id="sys-panel-everything-visible" aria-labelledby="sys-tab-everything-visible" data-system-panel="everything-visible" style="--accent:#dfeee8">
+        <p class="systems-num">07 · Everything Visible</p>
+        <h3>Reporting &amp; Visibility</h3>
+        <div class="systems-visual"><div class="sys-head"><span class="sys-title">Overview</span><span class="sys-meta">Live</span></div><div class="sys-body"><div class="sys-kpis"><div class="sys-kpi" style="--kb:#e6ecef"><div class="k">Revenue</div><div class="v">$18k</div></div><div class="sys-kpi" style="--kb:#dff0e4"><div class="k">Pipeline</div><div class="v">7</div></div><div class="sys-kpi" style="--kb:#f4e6bf"><div class="k">Cash</div><div class="v">$9k</div></div></div></div></div>
+        <p class="systems-caption">Revenue, pipeline and cash — one clear view.</p>
+      </article>
+        </div>
+  </div>
 </section>
 
 <section class="section" aria-labelledby="workflow-heading">
@@ -638,7 +692,7 @@
       <h2 id="free-session-preview-heading">Start with one free working session.</h2>
       <p>Bring one real question from one part of the business. We keep the first session practical on purpose so the next decision is easier to trust.</p>
       <div class="session-term-row" aria-label="Free working session terms">
-        <span class="session-pill">One area</span>
+        <span class="session-pill">One system</span>
         <span class="session-pill">One question</span>
         <span class="session-pill">Up to 60 minutes</span>
       </div>
@@ -662,7 +716,7 @@
           <path d="M22 48h112" stroke="#24454d" stroke-width="4" stroke-linecap="round"/>
           <path d="M22 68h124M22 84h124" stroke="#cad8d2" stroke-width="3" stroke-linecap="round"/>
           <rect x="22" y="108" width="58" height="28" rx="10" fill="#dff0ed"/>
-          <text x="34" y="126" font-size="11" fill="#11232c">1 area</text>
+          <text x="34" y="126" font-size="11" fill="#11232c">1 system</text>
           <rect x="88" y="108" width="68" height="28" rx="10" fill="#faefd4"/>
           <text x="101" y="126" font-size="11" fill="#11232c">1 question</text>
           <circle cx="48" cy="170" r="23" fill="#113238"/>
@@ -693,7 +747,7 @@
   <div class="callout">
     <div>
 
-      <h2>Start with one area.</h2>
+      <h2>Start with one system.</h2>
       <p>Book a free working session on one question in one of the seven systems. If the next step is clear, you can build that system directly or start with the full Business Improvement Plan.</p>
     </div>
     <a class="pill" href="contact.html#contact-form">Request a free working session</a>
