@@ -7,12 +7,12 @@ PUBLIC = Path(__file__).resolve().parents[1] / 'public'
 
 
 class StoryOfferRefreshTest(unittest.TestCase):
-    def test_homepage_keeps_headline_video_and_broad_small_business_positioning(self):
+    def test_homepage_keeps_split_hero_and_broad_small_business_positioning(self):
         home = (PUBLIC / 'index.html').read_text()
-        self.assertIn('Win more work. Help more customers. Get more time back.', home)
-        self.assertIn('hero.mp4', home)
-        self.assertIn('Practical AI and better systems for Jacksonville small businesses', home)
-        self.assertIn('even if you do not yet know what to fix.', home)
+        self.assertIn('Seven systems. One calmer business.', home)
+        self.assertIn('class="systems-demo"', home)
+        self.assertIn('practical AI and clear handoffs', home)
+        self.assertIn('Request a free working session', home)
         self.assertNotIn('from a free working session on one of seven business areas to a direct build or a full Business Improvement Plan when the next step is clear.', home)
 
     def test_pricing_uses_consumer_friendly_paths_and_keeps_written_terms(self):

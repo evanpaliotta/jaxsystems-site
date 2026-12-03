@@ -1,16 +1,16 @@
-"""Regression coverage for the approved free-session / two-path / seven-area offer."""
+"""Regression coverage for the approved free-session / two-path / seven-system offer."""
 import unittest
 from pathlib import Path
 
 PUBLIC = Path(__file__).resolve().parents[1] / 'public'
-AREAS = [
-    'Offer',
-    'Marketing',
-    'Sales',
-    'Delivery and customer experience',
-    'Retention',
-    'Operations and people',
-    'Finance',
+SYSTEMS = [
+    'Leads In',
+    'New Work Started',
+    'Work Delivered',
+    'Money Collected',
+    'Customers Kept',
+    'Team Coordinated',
+    'Everything Visible',
 ]
 
 
@@ -66,13 +66,13 @@ class OfferContractTest(unittest.TestCase):
         for marker in ('$3,000', '$1,000', '$500/month', '+$250/month', '$200/hour'):
             self.assertIn(marker, pricing)
 
-    def test_seven_business_areas_remain_in_the_help_catalogues(self):
+    def test_seven_business_systems_remain_in_the_help_catalogues(self):
         how_help = (PUBLIC / 'how-we-help.js').read_text()
         ways = (PUBLIC / 'ways-we-help.html').read_text()
-        for area in AREAS:
-            with self.subTest(area=area):
-                self.assertIn(area, ways)
-                self.assertIn(area, how_help)
+        for system in SYSTEMS:
+            with self.subTest(system=system):
+                self.assertIn(system, ways)
+                self.assertIn(system, how_help)
 
     def test_pricing_metadata_and_repeat_scope_match_the_approved_offer(self):
         pricing = (PUBLIC / 'pricing.html').read_text()
