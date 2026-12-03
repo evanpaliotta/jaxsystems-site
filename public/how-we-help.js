@@ -2697,7 +2697,7 @@ function ensureHeaderHelpNav() {
   const current = fallbackLink.getAttribute('aria-current') === 'page';
   const wrapper = document.createElement('div');
   wrapper.className = 'help-menu-wrap';
-  wrapper.innerHTML = `<a href="ways-we-help.html">How we help</a><button id="help-toggle" class="help-toggle${current ? ' is-current' : ''}" type="button" aria-expanded="false" aria-controls="help-navigation">Industries <span aria-hidden="true">⌄</span></button><div id="help-navigation" class="help-navigation" hidden><div class="help-menu-heading"><div><strong>Find your industry.</strong></div><button type="button" class="help-close" aria-label="Close industry navigation">Close ×</button></div><div class="help-grid"></div><p class="help-menu-note">19 industries. 57 examples. Your people stay in control.</p></div>`;
+  wrapper.innerHTML = `<button id="help-toggle" class="help-toggle${current ? ' is-current' : ''}" type="button" aria-expanded="false" aria-controls="help-navigation">Industries <span aria-hidden="true">⌄</span></button><div id="help-navigation" class="help-navigation" hidden><div class="help-menu-heading"><div><strong>Find your industry.</strong></div><button type="button" class="help-close" aria-label="Close industry navigation">Close ×</button></div><div class="help-grid"></div><p class="help-menu-note">19 industries. 57 examples. Your people stay in control.</p></div>`;
   fallbackLink.replaceWith(wrapper);
   navToggle = wrapper.querySelector('#help-toggle');
   navPanel = wrapper.querySelector('#help-navigation');
