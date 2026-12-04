@@ -157,12 +157,6 @@ main { display: grid; gap: 28px; }
   line-height: 1.05;
   color: var(--teal-deep);
 }
-.page-hero .title-wave {
-  display: block;
-  width: min(100%, 480px);
-  height: 34px;
-  margin: 8px 0 0;
-}
 .eyebrow {
   display: inline-flex;
   align-items: center;
