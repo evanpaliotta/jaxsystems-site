@@ -11,7 +11,7 @@ class StoryOfferRefreshTest(unittest.TestCase):
         home = (PUBLIC / 'index.html').read_text()
         self.assertIn('Win more work. Help more customers. Get more time back.', home)
         self.assertIn('class="systems-demo"', home)
-        self.assertIn('The operating system for your small business, built one step at a time', home)
+        self.assertIn('The operating system for your business, built one step at a time', home)
         self.assertNotIn('from a free working session on one of seven business areas to a direct build or a full Business Improvement Plan when the next step is clear.', home)
 
     def test_pricing_uses_consumer_friendly_paths_and_keeps_written_terms(self):
