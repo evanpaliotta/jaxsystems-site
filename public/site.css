@@ -161,6 +161,15 @@ main { display: grid; gap: 28px; }
   letter-spacing: -0.02em;
   color: var(--teal-deep);
 }
+/* All headings share the display voice (industries page keeps its own system) */
+body:not(.how-help-page) h3 {
+  font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Book Antiqua", "Times New Roman", serif;
+  font-style: italic;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.12;
+  color: var(--teal-deep);
+}
 /* Sandbox: unified display headline across page titles */
 .page-hero h1 {
   font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Book Antiqua", "Times New Roman", serif;
