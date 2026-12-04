@@ -199,9 +199,8 @@ body:not(.how-help-page) h3 {
   box-shadow: 0 0 0 6px rgba(212, 159, 45, 0.14);
 }
 .lede {
-  font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Book Antiqua", "Times New Roman", serif;
   font-size: 1.12rem;
-  line-height: 1.6;
+  line-height: 1.55;
   color: var(--ink-soft);
   max-width: 52rem;
   margin: 0;

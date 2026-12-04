@@ -35,9 +35,8 @@
 }
 
 .hero-systems-copy .lede {
-  font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Book Antiqua", "Times New Roman", serif;
-  font-size: 1.13rem;
-  line-height: 1.6;
+  font-size: 1.15rem;
+  line-height: 1.5;
   max-width: 32rem;
   color: var(--ink-soft);
 }
