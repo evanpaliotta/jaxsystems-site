@@ -13,6 +13,7 @@ CONTENT_PAGES = {
     'pricing.html',
     'contact.html',
     'privacy.html',
+    'confirmation.html',
 }
 REDIRECT_PAGES = {'how-it-works.html'}
 ALL_PAGES = CONTENT_PAGES | REDIRECT_PAGES
@@ -115,6 +116,7 @@ class PublicSiteTest(unittest.TestCase):
             'pricing.html': 'Pricing',
             'contact.html': 'Contact',
             'privacy.html': 'Privacy',
+            'confirmation.html': 'Session requested',
         }
         expected_canonicals = {
             'index.html': CANONICAL_BASE,
@@ -124,6 +126,7 @@ class PublicSiteTest(unittest.TestCase):
             'pricing.html': CANONICAL_BASE + 'pricing',
             'contact.html': CANONICAL_BASE + 'contact',
             'privacy.html': CANONICAL_BASE + 'privacy',
+            'confirmation.html': CANONICAL_BASE + 'confirmation',
         }
         descriptions = set()
         for page_name in ALL_PAGES:
