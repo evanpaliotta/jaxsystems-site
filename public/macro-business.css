@@ -108,7 +108,13 @@ body.macro-business-page .area-panel-copy > p:first-of-type {
 }
 
 body.macro-business-page .area-panel-copy h3 {
+  font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Book Antiqua", "Times New Roman", serif;
+  font-style: italic;
+  font-weight: 500;
   font-size: clamp(1.8rem, 2.9vw, 2.8rem);
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  color: var(--teal-deep);
 }
 
 body.macro-business-page .area-problem-fix {
