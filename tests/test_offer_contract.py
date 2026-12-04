@@ -64,7 +64,7 @@ class OfferContractTest(unittest.TestCase):
         pricing = (PUBLIC / 'pricing.html').read_text()
         self.assertNotIn('id="seven-areas-heading"', pricing)
         self.assertNotIn('The seven business areas stay the same.', pricing)
-        for marker in ('$2,999', '$999', '$499/month', '+$249/month', '$199/hour'):
+        for marker in ('$2,999', '$999', '$499/month', '+$249/month', '$249/hour'):
             self.assertIn(marker, pricing)
 
     def test_seven_business_systems_remain_in_the_help_catalogues(self):
