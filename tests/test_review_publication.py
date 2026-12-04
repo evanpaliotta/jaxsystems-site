@@ -36,7 +36,7 @@ class ReviewPublicationTest(unittest.TestCase):
         pricing = (PUBLIC / 'pricing.html').read_text()
         self.assertEqual(pricing.count('class="pricing-card"'), 3)
         self.assertNotIn('class="pricing-card featured"', pricing)
-        for amount in ('$3,000', '$1,000', '$500/month care', '+$250/month', '$200/hour'):
+        for amount in ('$2,999', '$999', '$499/month care', '+$249/month', '$199/hour'):
             self.assertIn(amount, pricing)
 
     def test_old_workflow_route_redirects_without_duplicate_page(self):

@@ -47,14 +47,15 @@ class OfferContractTest(unittest.TestCase):
     def test_pricing_page_explains_the_two_paid_paths_and_credit(self):
         pricing = (PUBLIC / 'pricing.html').read_text()
         for marker in (
-            'Build one system · from $3,000',
-            'Business Improvement Plan · $1,000',
-            '$3,000',
-            '$500/month care',
-            '+$250/month',
+            'Build one system · from $2,999',
+            'Business Improvement Plan · $999',
+            '$2,999',
+            '$499/month care',
+            '+$249/month',
             'signed scope card',
             'One implementation blueprint',
-            'credited in full',
+            'single-system audit',
+            'not credited toward a build',
         ):
             with self.subTest(marker=marker):
                 self.assertIn(marker, pricing)
@@ -63,7 +64,7 @@ class OfferContractTest(unittest.TestCase):
         pricing = (PUBLIC / 'pricing.html').read_text()
         self.assertNotIn('id="seven-areas-heading"', pricing)
         self.assertNotIn('The seven business areas stay the same.', pricing)
-        for marker in ('$3,000', '$1,000', '$500/month', '+$250/month', '$200/hour'):
+        for marker in ('$2,999', '$999', '$499/month', '+$249/month', '$199/hour'):
             self.assertIn(marker, pricing)
 
     def test_seven_business_systems_remain_in_the_help_catalogues(self):
@@ -76,7 +77,7 @@ class OfferContractTest(unittest.TestCase):
 
     def test_pricing_metadata_and_repeat_scope_match_the_approved_offer(self):
         pricing = (PUBLIC / 'pricing.html').read_text()
-        self.assertIn('content="Jacksonville pricing: a free working session, a $1,000 Business Improvement Plan, and seven systems each starting at $3,000 with five clear factors that move the price.', pricing)
+        self.assertIn('content="Jacksonville pricing: a free working session, a $999 Business Improvement Plan, and seven systems each starting at $2,999 with five clear factors that move the price.', pricing)
         self.assertNotIn('pricing for discovery', pricing)
         self.assertIn('approved setup and access', pricing)
         self.assertNotIn('setup and approach', pricing)

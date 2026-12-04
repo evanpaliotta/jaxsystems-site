@@ -24,15 +24,15 @@ class BusinessImprovementReleaseTest(unittest.TestCase):
             'free working session',
             'One question, one system',
             'Business Improvement Plan',
-            'Build one system · from $3,000',
-            'Business Improvement Plan · $1,000',
-            '$3,000',
-            '$500/month care',
-            '+$250/month',
+            'Build one system · from $2,999',
+            'Business Improvement Plan · $999',
+            '$2,999',
+            '$499/month care',
+            '+$249/month',
             'Priorities',
             'measurement',
             'One implementation blueprint',
-            'You keep the plan either way',
+            'You keep the plan',
         ):
             self.assertTrue(part in html, part)
         self.assertTrue('targets are not guaranteed results' in html and 'A high-level review of all seven systems' in html)
